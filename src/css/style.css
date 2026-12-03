@@ -1,5 +1,4 @@
-@import url('https://fonts.free/static/fontfiles/montserrat/montserrat.css');
-@import url('https://fonts.free/static/fontfiles/poppins/poppins.css');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=VT323&display=swap');
 :root {
   --bg-rosa-melon: #ffb7a1;
   --y2k-accent-pink: #ff6b8b;
@@ -10,9 +9,9 @@
   --glass-bg: rgba(255, 255, 255, 0.7);
   --glass-border: rgba(255, 255, 255, 0.9);
   --window-header: linear-gradient(90deg, #ff6b8b 0%, #ff8e53 100%);
-  --fuente-titulo: font-family: 'Montserrat', sans-serif;
-  --fuente-texto: font-family: 'Poppins', sans-serif;
-  --fuente-especial: font-family: 'VT323', monospace;
+  --fuente-titulo: 'Montserrat', sans-serif;
+  --fuente-texto: 'Poppins', sans-serif;
+  --fuente-especial: 'VT323', monospace;
 }
 
 /* Fondos de pagina */
@@ -25,9 +24,9 @@
       margin: 0;
       padding: 0;
       background-color: var(--bg-rosa-melon);
-      font-family: var(--fuente-texto);
       color: #2e1a23;
       overflow-x: hidden;
+      font-family: var(--fuente-texto);
       min-height: 100vh;
     }
 
@@ -44,7 +43,7 @@
 
     /* Fuente de titulos */
     h1, h2, h3, h4, .brand-font, .retro-title {
-      font-family: var(--fuente-titulo);
+      font-family: var(--fuente-titulo)!important;
     }
 
     /* Y2K card */
@@ -77,6 +76,7 @@
       align-items: center;
       color: white;
       font-family: var(--fuente-especial);
+      font-size: 1rem;
       letter-spacing: 0.5px;
       border-bottom: 2px solid rgba(255, 255, 255, 0.8);
     }
@@ -185,8 +185,8 @@
       color: #ff9ff3;
       padding: 2px 8px;
       border-radius: 6px;
-      font-family: monospace;
-      font-size: 0.85rem;
+      font-family: var(--fuente-especial);
+      font-size: 1rem;
     }
 
     /* pie de pagina */

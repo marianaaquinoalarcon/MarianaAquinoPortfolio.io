@@ -1,6 +1,6 @@
 document.querySelector("#inicio").innerHTML = `
 <!-- Hero -->
-<div class="row g-4 align-items-stretch w-100 justify-content-between">
+<div class="row g-4 align-items-stretch align-items-center w-100">
   <!-- Columna Izquierda -->
   <div class="col-lg-7 d-flex flex-column">
     <div class="y2k-card p-5 rounded-4 shadow-lg flex-grow-1 d-flex flex-column justify-content-between">
@@ -9,11 +9,11 @@ document.querySelector("#inicio").innerHTML = `
         <h1 class="display-4 fw-bold text-y2k-gradient mb-2">
           Mariana Arleth Aquino Alarcón 
         </h1>
-        <h2 class="h3 fw-bold text-dark mb-3">
+        <h3 class=" text-dark mb-3">
           Desarrolladora Java Full Stack Jr. 
-          </h2>
-          Mi enfoque principal es el Backend, respaldado por una sólida lógica de control y metodologías ágiles.
+          </h3>
           <h3 class="lead mb-4">
+          Mi enfoque principal es el Backend, respaldado por una sólida lógica de control y metodologías ágiles.
           </h3>
         <!-- Botones de Acción -->
         <div class="d-flex flex-wrap gap-3">

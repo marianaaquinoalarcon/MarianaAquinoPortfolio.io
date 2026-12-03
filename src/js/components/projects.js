@@ -11,9 +11,9 @@ document.querySelector("#proyectos").innerHTML = `
               <span class="y2k-badge">E-commerce</span>
               <i class="fa-solid fa-shop text-danger fs-5"></i>
             </div>
-            <h3 class="h4 fw-bold">Ajolote & Grulla</h3>
+            <h3 class="fw-bold">Ajolote & Grulla</h3>
             <img src="./src/assets/A&J.png" class="card-img-top" alt="Ajolote and Grulla" style="height: 180px;">
-            <p class="text-secondary small py-2">
+            <p class="text-secondary py-2">
             Plataforma de comercio electrónico especializada en papelería japonesa, con catálogo de productos y diseño responsivo.
             </p>
             <div class="d-flex flex-wrap gap-2 mb-2">
@@ -26,7 +26,7 @@ document.querySelector("#proyectos").innerHTML = `
             </div>
           </div>
           <div class="d-flex gap-2 mt-auto">
-            <a href="https://edgodinez.github.io/Ajolote-y-Grulla/" target="_blank" rel="noopener noreferrer" class="btn btn-y2k btn-sm small">Ver Demo</a>
+            <a href="https://edgodinez.github.io/Ajolote-y-Grulla/" target="_blank" rel="noopener noreferrer" class="btn btn-y2k btn-sm">Ver Demo</a>
             <a target="_blank" rel="noopener noreferrer" class="btn btn-y2k btn-sm small">Ver Código</a>
           </div>
         </div>
@@ -41,7 +41,7 @@ document.querySelector("#proyectos").innerHTML = `
             </div>
             <h3 class="h4 fw-bold">Agenda telefonica</h3>
             <img src="./src/assets/Agenda.png" class="card-img-top" alt="Proyecto Agenda Java" style="height: 180px;">
-            <p class="text-secondary small py-2">
+            <p class="text-secondary py-2">
               Aplicación de consola para gestionar una agenda de contactos: agrega, busca, lista, modifica y elimina contactos con validaciones integradas.
             </p>
             <div class="d-flex flex-wrap gap-2 mb-2">
@@ -65,7 +65,7 @@ document.querySelector("#proyectos").innerHTML = `
             </div>
             <h3 class="h4 fw-bold">SportCommerce</h3>
             <img src="./src/assets/sportcommerce.png" class="card-img-top" alt="Landing page SportCommerce" style="height: 180px;">
-            <p class="text-secondary small py-2">
+            <p class="text-secondary py-2">
              Tienda en línea enfocada en artículos de deporte y ejercicio, desarrollada con tecnologías web y una interfaz adaptable.
             </p>
             <div class="d-flex flex-wrap gap-2 mb-2">
