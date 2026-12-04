@@ -26,8 +26,8 @@ document.querySelector("#proyectos").innerHTML = `
         </div>
       </div>
       <div class="d-flex gap-2 mt-auto">
-        <a href="https://edgodinez.github.io/Ajolote-y-Grulla/" target="_blank" rel="noopener noreferrer" class="btn btn-y2k w-50 btn-sm">Ver Demo</a>
-        <a target="_blank" rel="noopener noreferrer" class="btn btn-y2k btn-sm w-50 small">Ver Código</a>
+        <a href="https://edgodinez.github.io/Ajolote-y-Grulla/" target="_blank" rel="noopener noreferrer" class="btn btn-y2k w-50 ">Ver Demo</a>
+        <a target="_blank" rel="noopener noreferrer" class="btn btn-y2k w-50">Ver Código</a>
       </div>
     </div>
   </div>
@@ -63,7 +63,7 @@ document.querySelector("#proyectos").innerHTML = `
           <span class="y2k-badge">Landing Page</span>
           <i class="fa-solid fa-bag-shopping text-danger fs-5"></i>
         </div>
-        <h3 class="fw-bold">SportCommerce</h3>
+        <h3 class="fw-bold ">SportCommerce</h3>
         <img src="./src/assets/sportcommerce.png" class="card-img-top" alt="Landing page SportCommerce" style="height: 180px;">
         <p class="text-secondary py-2">
           Tienda en línea enfocada en artículos de deporte y ejercicio, desarrollada con tecnologías web y una interfaz adaptable.

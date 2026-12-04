@@ -1,6 +1,6 @@
 document.querySelector("#inicio").innerHTML = `
 <!-- Hero -->
-<div class="row g-4 align-items-stretch align-items-center w-100">
+<div class="row g-4 align-items-stretch">
   <!-- Columna Izquierda -->
   <div class="col-lg-7 d-flex flex-column">
     <div class="y2k-card p-5 rounded-4 shadow-lg flex-grow-1 d-flex flex-column justify-content-between">

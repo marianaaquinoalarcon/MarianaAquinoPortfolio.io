@@ -45,8 +45,8 @@ document.querySelector("#contacto").innerHTML = `
             <i class="fa-solid fa-envelope"></i>
           </div>
           <div>
-            <h3 class="h6 fw-bold mb-1">Correo electrónico</h3>
-            <p class="lead text-dark fs-6">marianaalarcon519@gmail.com</p>
+            <h3 class="h6 fw-bold mb-1 text-break">Correo electrónico</h3>
+            <p class="lead text-dark fs-6 text-break">marianaalarcon519@gmail.com</p>
           </div>
         </div>
         <div class="stack-box d-flex align-items-start gap-3">
@@ -54,8 +54,8 @@ document.querySelector("#contacto").innerHTML = `
             <i class="fa-brands fa-github"></i>
           </div>
           <div>
-            <h3 class="h6 fw-bold mb-1">GitHub</h3>
-            <p class="lead text-dark fs-6">@marianaaquinoalarcon</p>
+            <h3 class="h6 fw-bold mb-1 text-break">GitHub</h3>
+            <p class="lead text-dark fs-6 text-break">@marianaaquinoalarcon</p>
           </div>
         </div>
         <div class="stack-box d-flex align-items-start gap-3">
@@ -63,8 +63,8 @@ document.querySelector("#contacto").innerHTML = `
             <i class="fa-brands fa-linkedin"></i>
           </div>
         <div>
-          <h3 class="h6 fw-bold mb-1">LinkedIn</h3>
-          <p class="lead text-dark fs-6">linkedin.com/in/mariana-arleth-aquino-alarcon </p>      
+          <h3 class="h6 fw-bold mb-1 text-break">LinkedIn</h3>
+          <p class="lead text-dark fs-6 text-break">linkedin.com/in/mariana-arleth-aquino-alarcon </p>      
         </div>
       </div>
     </div>
