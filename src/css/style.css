@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=VT323&display=swap');
 :root {
   --bg-rosa-melon: #ffb7a1;
   --y2k-accent-pink: #ff6b8b;
@@ -9,56 +8,82 @@
   --glass-bg: rgba(255, 255, 255, 0.7);
   --glass-border: rgba(255, 255, 255, 0.9);
   --window-header: linear-gradient(90deg, #ff6b8b 0%, #ff8e53 100%);
-  --fuente-titulo: 'Montserrat', sans-serif;
+  /* --fuente-titulo: 'Montserrat', sans-serif;
   --fuente-texto: 'Poppins', sans-serif;
-  --fuente-especial: 'VT323', monospace;
+  --fuente-especial: 'VT323', monospace; */
+   --font-primary: 'Poppins', sans-serif;
+    --font-secondary: 'Space Mono', monospace;
 }
 
 /* Fondos de pagina */
+* {
+  box-sizing: border-box;
+}
 
- * {
-      box-sizing: border-box;
-    }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 50px; /* alto del navbar + el espacio que quieres de separación */
+}
 
-    body {
-      margin: 0;
-      padding: 0;
-      background-color: var(--bg-rosa-melon);
-      color: #2e1a23;
-      overflow-x: hidden;
-      font-family: var(--fuente-texto);
-      min-height: 100vh;
-    }
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-rosa-melon);
+  color: #2e1a23;
+  overflow-x: hidden;
+  min-height: 100vh;
+  font-family: var(--font-primary);
+  font-weight: 400;
+} 
 
-    /* Fondo de lluvia de estrellas */
-    #y2k-canvas {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100vw;
-      height: 100vh;
-      z-index: -1;
+/* Fondo de lluvia de estrellas */
+#y2k-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
       pointer-events: none;
     }
 
     /* Fuente de titulos */
     h1, h2, h3, h4, .brand-font, .retro-title {
-      font-family: var(--fuente-titulo)!important;
+      font-family: var(--font-primary);    
+      font-weight: 700;
     }
-
-    /* Y2K card */
-    .y2k-card {
-      background: var(--glass-bg);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 3px solid var(--glass-border);
-      border-radius: 24px;
-      box-shadow: 0 12px 35px rgba(232, 67, 147, 0.18), 
-                  inset 0 0 15px rgba(255, 255, 255, 0.7);
+    
+    h1 {
+        font-size: clamp(2rem, 5vw, 4rem);
     }
-
-    /* Y2K Window */
-    .y2k-window {
+    
+    h2 {
+        font-size: clamp(1.5rem, 3vw, 2.5rem);
+    }
+    
+    h3 {
+        font-size: clamp(1.2rem, 2vw, 1.8rem);
+    }
+    
+    p {
+        font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+        line-height: 1.6;
+    }
+      
+      /* Y2K card */
+      .y2k-card {
+        position: relative;
+        background: var(--glass-bg);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 3px solid var(--glass-border);
+        border-radius: 24px;
+        box-shadow: 0 12px 35px rgba(232, 67, 147, 0.18), 
+        inset 0 0 15px rgba(255, 255, 255, 0.7);
+      }
+      
+      /* Y2K Window */
+      .y2k-window {
       background: rgba(255, 255, 255, 0.82);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
@@ -118,7 +143,7 @@
       transform: scale(1.04) translateY(-2px);
       box-shadow: 0 10px 22px rgba(255, 42, 116, 0.45), inset 0 2px 6px rgba(255, 255, 255, 0.9);
     }
-
+    
     .btn-y2k-outline {
       background: rgba(255, 255, 255, 0.65);
       color: var(--y2k-hot-pink);
@@ -128,21 +153,21 @@
       padding: 12px 28px;
       transition: all 0.25s ease;
     }
-
+    
     .btn-y2k-outline:hover {
       background: var(--y2k-hot-pink);
       color: white;
       transform: scale(1.04) translateY(-2px);
       box-shadow: 0 8px 20px rgba(255, 42, 116, 0.3);
     }
-
+    
     /* Texto*/
     .text-y2k-gradient {
       background: linear-gradient(45deg, #d63031, var(--y2k-hot-pink), #e84393);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
-
+    
     /* Y2K Badges */
     .y2k-badge {
       background: rgba(255, 255, 255, 0.9);
@@ -164,7 +189,7 @@
       border-color: #b197fc;
       font-size: 0.75rem;
     }
-
+    
     /* Stack*/
     .stack-box {
       background: rgba(255, 255, 255, 0.7);
@@ -180,14 +205,15 @@
       background: rgba(255, 255, 255, 0.85);
     }
 
-    .code-tag {
+     .code-tag {
       background: #2b1d28;
       color: #ff9ff3;
       padding: 2px 8px;
       border-radius: 6px;
-      font-family: var(--fuente-especial);
       font-size: 1rem;
-    }
+      font-family: var(--font-secondary);
+    font-weight: 400;
+    } 
 
     /* pie de pagina */
     .y2k-footer{
@@ -203,3 +229,39 @@
       0% { transform: scale(1) rotate(0deg); opacity: 0.8; }
       100% { transform: scale(1.25) rotate(15deg); opacity: 1; }
     }
+
+    img {
+    max-width: 100%;
+    height: auto;
+}
+
+.stack-box > div {
+    min-width: 0;
+}
+
+.code-tag {
+    display: inline-block;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    margin-bottom: 5px;
+}
+
+@media (max-width: 576px) {
+
+    .y2k-card.p-5 {
+        padding: 24px !important;
+    }
+
+    .display-4 {
+        font-size: 2rem;
+        overflow-wrap: anywhere;
+    }
+
+    .btn-y2k-outline {
+        padding: 10px 16px;
+    }
+
+    .y2k-window {
+        width: 100%;
+    }
+}

@@ -1,7 +1,8 @@
+
 document.querySelector("#navbar").innerHTML = `
 <div class="container">
   <a class="navbar-brand y2k-card px-4 py-2 d-flex align-items-center gap-2" href="./">
-    <span id="portfolio" class="fw-bold text-y2k-gradient fs-4"><i class="fa-solid fa-user"></i></span>
+    <span id="portfolio" class="fw-bold text-y2k-gradient fs-4">Mariana Aquino</span>
   </a>
   <button class="navbar-toggler y2k-card p-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
     <span class="navbar-toggler-icon"></span>
@@ -32,3 +33,21 @@ document.querySelector("#navbar").innerHTML = `
   </div>
 </div>
 `;
+
+const navLinks = document.querySelectorAll('#navbarNav .nav-link');
+const navbarNav = document.querySelector('#navbarNav');
+
+navLinks.forEach(link => {
+
+    link.addEventListener('click', () => {
+
+        if (navbarNav.classList.contains('show')) {
+
+            const collapse = window.bootstrap.Collapse.getOrCreateInstance(
+                navbarNav,
+                { toggle: false }
+            );
+            collapse.hide();
+        }
+    });
+});

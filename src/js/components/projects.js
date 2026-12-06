@@ -26,8 +26,8 @@ document.querySelector("#proyectos").innerHTML = `
         </div>
       </div>
       <div class="d-flex gap-2 mt-auto">
-        <a href="https://edgodinez.github.io/Ajolote-y-Grulla/" target="_blank" rel="noopener noreferrer" class="btn btn-y2k w-50 ">Ver Demo</a>
-        <a target="_blank" rel="noopener noreferrer" class="btn btn-y2k w-50">Ver Código</a>
+        <a href="https://edgodinez.github.io/Ajolote-y-Grulla/" target="_blank" rel="noopener noreferrer" class="btn btn-y2k w-50 text-nowrap">Ver Demo</a>
+        <a target="_blank" rel="noopener noreferrer" class="btn btn-y2k w-50 text-nowrap">Ver Código</a>
       </div>
     </div>
   </div>

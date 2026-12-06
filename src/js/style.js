@@ -5,7 +5,8 @@ const canvas = document.getElementById('y2k-canvas');
     let particles = [];
 
     // Configuración constante limpia de la lluvia de estrellas
-    const STAR_COUNT = 75;
+    //const STAR_COUNT = 75;
+    const STAR_COUNT = window.innerWidth <= 768 ? 20 : 75;
     const BASE_SPEED = 1.6;
 
     function resizeCanvas() {
