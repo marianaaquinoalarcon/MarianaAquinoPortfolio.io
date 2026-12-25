@@ -32,10 +32,10 @@ document.querySelector("#contacto").innerHTML = `
     <div class="invalid-feedback">El mensaje debe tener al menos 10 caracteres.</div>
   </div>
   <div class="mb-4">
-              <label class="form-label fw-bold small">Mensaje</label>
-              <textarea id="mensaje" name="mensaje" class="form-control rounded-4 p-3" rows="4" placeholder="Escribe tu mensaje aquí..." required minlength="20" maxlength="200"></textarea>
-              <div class="invalid-feedback">El mensaje debe tener al menos 20 caracteres.</div>
-        </div>
+    <label class="form-label fw-bold small">Mensaje</label>
+    <textarea id="mensaje" name="mensaje" class="form-control rounded-4 p-3" rows="4" placeholder="Escribe tu mensaje aquí..." required minlength="20" maxlength="200"></textarea>
+    <div class="invalid-feedback">El mensaje debe tener al menos 20 caracteres.</div>
+  </div>
   <input type="text" name="_gotcha" class="d-none" tabindex="-1" autocomplete="off">
   <div class="text-center">
     <button type="submit" id="btnEnvioContacto" class="btn btn-y2k px-5 py-2 w-100 rounded-pill">

@@ -4,7 +4,8 @@ document.querySelector("#about").innerHTML = `
 </div>
 
 <div class="row justify-content-center">
-  <div class="col-lg-12">
+<div class="col-md-4"
+  <div class="col-md-8">
     <div class="y2k-card about-card p-5 rounded-4 shadow-lg text-start">
       <div class="position-absolute top-0 end-0 m-3 fs-3 text-warning pulse-star"><i class="fa-solid fa-shield-cat"></i></div>
       <h3 class=" fw-bold text-dark mb-3">Conoce un poco sobre mí</h3>
